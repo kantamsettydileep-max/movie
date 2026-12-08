@@ -6,7 +6,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 st.title("Movie Recommendation System")
 
 # Load the dataset from the same folder as this app
-movies = pd.read_csv(r"D:\movie_recomendation\movies_500.csv")
+movies = pd.read_csv("movies_500.csv")
 
 # Combine genres and descriptions for comparison
 movies["features"] = (
